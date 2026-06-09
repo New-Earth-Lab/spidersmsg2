@@ -1,0 +1,27 @@
+# Build artifacts / compiled output
+bin/
+build/
+*.o
+*.a
+*.so
+*.so.*
+*.lo
+*.obj
+
+# Compiled executables (rebuild from src/ via Makefile)
+spidersmsg
+spiderspoll
+*.bak-preuri-*
+
+# Large data / captures (rebuild or re-capture; > size limit)
+*.fits
+*.gif
+*.mat
+*.npy
+
+# Editor / OS junk
+.*.swp
+*~
+.DS_Store
+__pycache__/
+*.pyc

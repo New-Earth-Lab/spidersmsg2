@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sbe:messageSchema xmlns:sbe="http://fixprotocol.io/2016/sbe" xmlns:xi="http://www.w3.org/2001/XInclude" package="event" id="6" version="0" semanticVersion="" description="Schema for event messages" byteOrder="littleEndian">
+    <types>
+    <composite name="messageHeader" description="Message identifiers and length of message root.">
+        <type name="blockLength" primitiveType="uint16"/>
+        <type name="templateId" primitiveType="uint16"/>
+        <type name="schemaId" primitiveType="uint16"/>
+        <type name="version" primitiveType="uint16"/>
+    </composite>
+    <composite name="groupSizeEncoding" description="Repeating group dimensions.">
+        <type name="blockLength" primitiveType="uint16"/>
+        <type name="numInGroup" primitiveType="uint16"/>
+    </composite>
+    <composite name="varStringEncoding" description="Variable length UTF-8 String.">
+        <type name="length" primitiveType="uint32" maxValue="1073741824"/>
+        <type name="varData" primitiveType="uint8" length="0" characterEncoding="UTF-8"/>
+    </composite>
+    <composite name="varAsciiEncoding" description="Variable length ASCII String.">
+        <type name="length" primitiveType="uint32" maxValue="1073741824"/>
+        <type name="varData" primitiveType="uint8" length="0" characterEncoding="ASCII"/>
+    </composite>
+    <composite name="varDataEncoding" description="Variable length binary blob.">
+        <type name="length" primitiveType="uint32" maxValue="1073741824"/>
+        <type name="varData" primitiveType="uint8" length="0"/>
+    </composite>
+    <composite name="SpidersMessageHeader" description="Common fields of SPIDERS messages">
+        <type name="channelRcvTimestampNs" primitiveType="int64" description="Timestamp of received message (optionally inserted by UDP transport)"/>
+        <type name="channelSndTimestampNs" primitiveType="int64" description="Timestamp of message sent (optionally inserted by UDP transport)"/>
+        <type name="TimestampNs" primitiveType="int64" description="Message Timestamp"/>
+        <type name="correlationId" primitiveType="int64" description="Unique number to track message"/>
+        <type name="description" primitiveType="char" length="32" description="Metadata field"/>
+    </composite>
+    <type name="EventName" description="Fixed string event name" primitiveType="char" length="32"/>
+    <type name="HeaderHash" description="Hashed value of static header members" primitiveType="uint32"/>
+    <type name="Dim" description="Non-zero unsigned" primitiveType="uint32" minValue="1"/>
+    <type name="UInt32Array2" description="Fixed length array (2) of uint32" primitiveType="uint32" length="2"/>
+    <type name="UInt32Array4" description="Fixed length array (4) of uint32" primitiveType="uint32" length="4"/>
+
+</types>
+    <types>
+        <enum name="ValueFormat" decscription="Value Format" encodingType="int32">
+            <validValue name="ValueFormatNothing">0</validValue>
+            <validValue name="ValueFormatNumber">1</validValue>
+            <validValue name="ValueFormatString">2</validValue>
+            <validValue name="ValueFormatMessage">3</validValue>
+        </enum>
+    </types>
+    <sbe:message name="EventMessage" id="1" description="Event Message Format">
+        <field name="header" id="1" type="SpidersMessageHeader"/>
+        <field name="name" id="2" description="Event identifier" type="EventName"/>
+        <field name="format" id="3" description="Data format for value" type="ValueFormat"/>
+        <data name="value" id="20" description="Byte buffer containing value" type="varDataEncoding"/>
+    </sbe:message>
+     <sbe:message name="StatusRequestMessage" id="2" description="Request current state to be emitted in the form of EventMessages">
+        <field name="header" id="1" type="SpidersMessageHeader"/>
+    </sbe:message>
+</sbe:messageSchema>

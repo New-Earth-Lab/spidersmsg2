@@ -1,0 +1,63 @@
+ 1720  /opt/spiders/bin/spidersmsg --help
+ 1721  /opt/spiders/bin/spidersmsg --stream 301 --event Stop
+ 1722  vim /opt/spiders/bin/spidersmsg 
+ 1725  /opt/spiders/bin/spidersmsg --stream 301 --event Stop
+ 1852  /opt/spiders/bin/spidersmsg --stream 301 --event Stop
+ 2857  /opt/spiders/bin/spidersmsg --stream 301 --event Stop
+ 2858  which /opt/spiders/bin/spidersmsg
+ 2859  code /opt/spiders/bin/spidersmsg
+ 2861  sudo /opt/spiders/bin/spidersmsg --stream 301 --event Stop
+ 2862  code /opt/spiders/bin/spidersmsg
+ 2863  sudo /opt/spiders/bin/spidersmsg --stream 301 --event Stop
+ 2864  /opt/spiders/bin/spidersmsg --stream 301 --event Stop
+ 2993  vim /opt/spiders/bin/spidersmsg 
+ 2994  cp /opt/spiders/bin/spidersmsg  /opt/spiders/bin/spidersdump
+ 4441  /opt/spiders/bin/spidersmsg --stream 301 --event Stop
+ 5403  spidersmsg --stream 901 --event serialno=27261006
+ 8003  spidersmsg --stream 701 --event dark=/mnt/datadrive/DATA/Goldeye/dark.fits --event flat=/mnt/datadrive/DATA/Goldeye/flat.fits
+ 8004  spidersmsg --help
+ 8005  spidersmsg --dir /dev/shm/aeron-rtc/ --stream 701 --event dark=/mnt/datadrive/DATA/Goldeye/dark.fits --event flat=/mnt/datadrive/DATA/Goldeye/flat.fits
+ 8006  spidersmsg --dir /dev/shm/aeron-rtc/ --stream 701 --event dark=/mnt/datadrive/DATA/Goldeye/dark.fits --event flat=/mnt/datadrive/DATA/Goldeye/flat.fits --event Play
+ 8007  spidersmsg  --stream 701 --event dark=/mnt/datadrive/DATA/Goldeye/dark.fits --event flat=/mnt/datadrive/DATA/Goldeye/flat.fits --event Play
+ 8009  ls -trl /opt/spiders/bin/spidersmsg
+ 8061  which spidersmsg 
+ 8063  vim `which spidersmsg`
+ 8072  /opt/spiders/bin/spidersmsg
+ 8073  cat /opt/spiders/bin/spidersmsg
+ 8074  vim /opt/spiders/bin/spidersmsg
+ 8079  sudo restorecon -rv /opt/spiders/bin/spidersmsg
+ 8083  ls -lZ /opt/spiders/bin/spidersmsg
+ 8084  dos2unix /opt/spiders/bin/spidersmsg
+ 8085  dos2unix /home/spiders/.julia/dev/SpidersMessageEncoding/app/spidersmsg
+ 8086  vim /opt/spiders/bin/spidersmsg
+ 8087  vim /home/spiders/.julia/dev/SpidersMessageEncoding/app/spidersmsg
+ 8088  sudo restorecon -rv /home/spiders/.julia/dev/SpidersMessageEncoding/app/spidersmsg
+ 8092  cat /home/spiders/.julia/dev/SpidersMessageEncoding/app/spidersmsg
+ 8096  cat /home/spiders/.julia/dev/SpidersMessageEncoding/app/spidersmsg
+ 8936  /opt/spiders/bin/spidersmsg --stream 301 --event Stop
+ 8937  /opt/spiders/bin/spidersmsg --stream 401 --event Stop
+ 8954  spidersmsg --tream 1831 --event --event Connect --event Ch6PCOunter 1 --event Ch6OCOunter 1
+ 8955  spidersmsg --stream 1831 --event --event Connect --event Ch6PCOunter 1 --event Ch6OCOunter 1
+ 8956  spidersmsg --stream 1831 --event --event Connect --event Ch6PCOunter=1 --event Ch6OCOunter=1
+ 8957  spidersmsg --stream 1831 --event Connect --event Ch6PCOunter=1 --event Ch6OCOunter=1
+ 8958  spidersmsg --stream 1831 --event --event Ch6PCOunter=1 --event Ch6OCOunter=1
+ 8959  spidersmsg --stream 1831 --event Ch6PCOunter=1 --event Ch6OCOunter=1
+ 8960  spidersmsg --stream 1831 --event Ch6PCOunter=1 --event Ch6OCOunter=0
+ 8961  spidersmsg --stream 1831 --event Ch6PCOunter=1 --event Ch6OCOunter=19
+ 8962  spidersmsg --stream 1831 --event Ch6Mode=NORMAL
+ 8963  spidersmsg --stream 1831 --event Ch6Mode=NORM
+ 9145  /opt/spiders/bin/spidersmsg --stream 401 --event Stop
+ 9414  /opt/spiders/bin/spidersmsg --stream 401 --event Stop
+10107  /opt/spiders/bin/spidersmsg --stream 401 --event Stop
+10150  /opt/spiders/bin/spidersmsg --stream 401 --event Stop
+10389  /opt/spiders/bin/spidersmsg --stream 401 --event Stop
+10651  /opt/spiders/bin/spidersmsg --stream 801 --event StatusRequest
+10773  /opt/spiders/bin/spidersmsg --stream 401 --event Stop
+10775  /opt/spiders/bin/spidersmsg --stream 101 --event Stop
+10836  spidersmsg --stream 901 --event Connect --event Interlock=0
+10837  spidersmsg --stream 901 --event StatusRequest
+11080  spidersmsg --stream 2111 --event outlet_7=1
+11081  spidersmsg --stream 2111 --event outlet_7=0
+11182  mkdir spidersmsg2
+11183  cd spidersmsg2/
+11184  history | grep spidersmsg > history.txt
